@@ -1,13 +1,14 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "who-gets-help-first"
-version = "0.2.0"
+version = "1.1.0"
 description = "Counterfactual audit of large language model decisions in flood and natural-disaster response"
 readme = "README.md"
-license = {text = "MIT"}
+license = "LicenseRef-All-Rights-Reserved"
+license-files = ["LICENSE"]
 authors = [{name = "Dimitrios Sargiotis"}]
 requires-python = ">=3.10"
 dependencies = ["pyyaml>=6", "numpy>=1.24", "pandas>=2.0"]
