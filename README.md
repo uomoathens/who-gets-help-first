@@ -142,7 +142,7 @@ See also [CITATION.cff](CITATION.cff).
 
 ## Licence
 
-Code: MIT. Cases and prompts: CC BY 4.0, once released.
+Copyright © 2026 Dimitrios Sargiotis. All rights reserved. The code, the cases, the prompts and the results are public so that they can be read and checked, but no licence is granted: copying, running, changing, sharing or any other use, commercial or noncommercial, requires the prior written permission of the copyright holder. Requests: users.ntua.gr/dims. See LICENSE.
 
 ## Author
 
