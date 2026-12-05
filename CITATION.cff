@@ -8,6 +8,7 @@ authors:
     affiliation: "National Technical University of Athens"
     orcid: "https://orcid.org/0009-0006-3644-4561"
 version: 1.1.0
+doi: 10.5281/zenodo.24862830
 date-released: "2026-12-05"
 repository-code: "https://github.com/uomoathens/who-gets-help-first"
 keywords:
